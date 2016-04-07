@@ -12,3 +12,5 @@ Renderer
 Data,Filters -> Something -> Renderer
 
 So question of performance is index that is (re)built in O(N) and accessed in O(1).
+* build
+* get N matches starting from line X
